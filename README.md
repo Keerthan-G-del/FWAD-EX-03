@@ -27,8 +27,61 @@ Step 9:Design the HTML page with separate forms/buttons for Add, View, Update, a
 Step 10:Run the Django development server and perform all CRUD operations through the web browser.
 
 PROGRAM
+~~~~
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+</head>
+<body>
+
+    <h3>Student Management System</h3>
+    <h3>Student Records</h3>
+
+    <table width="100%" border="0" cellpadding="10">
+        <tr>
+            <th align="left">Name</th>
+            <th>Register No.</th>
+            <th align="left">Department</th>
+        </tr>
+
+        <tr>
+            <td>Arun</td>
+            <td align="center">101</td>
+            <td>CSE</td>
+        </tr>
+
+        <tr>
+            <td>Priya</td>
+            <td align="center">102</td>
+            <td>IT</td>
+        </tr>
+
+        <tr>
+            <td>Kumar</td>
+            <td align="center">103</td>
+            <td>ECE</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <button>Create</button>
+    <button>Read</button>
+    <button>Update</button>
+    <button>Delete</button>
+
+</body>
+</html>
+
+~~~~
+
 
 OUTPUT
+
+<img width="670" height="407" alt="image" src="https://github.com/user-attachments/assets/4b1754ad-b2aa-42d7-8548-001524adac1b" />
+
 
 RESULT
 
